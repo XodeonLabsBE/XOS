@@ -1,0 +1,49 @@
+{
+  "announcement": "Un espace de travail. Trois plateformes. Gratuit et en évolution.",
+  "brand": "XOS",
+  "blocks": [
+    {
+      "id": "welcome",
+      "type": "hero",
+      "eyebrow": "TON ESPACE, À TA FAÇON",
+      "title": "Tout ton univers.\nUn seul espace.",
+      "body": "XOS réunit tes outils du quotidien dans une interface claire et personnalisable — sur ordinateur, téléphone et tablette.",
+      "primaryLabel": "Découvrir les versions",
+      "primaryUrl": "#platforms",
+      "secondaryLabel": "Explorer le projet",
+      "secondaryUrl": "https://github.com/XodeonLabsBE/XOS",
+      "badge": "Un projet libre, pensé pour toi"
+    },
+    {
+      "id": "platforms",
+      "type": "platforms",
+      "title": "Choisis ton espace",
+      "subtitle": "Commence sur la plateforme qui te convient. Chaque version a son propre guide et ses mises à jour.",
+      "items": [
+        { "name": "Windows", "tag": "DESKTOP PORTABLE", "description": "Un bureau complet à emporter sur ton PC ou une clé USB. Barre supérieure, dock, fenêtres et outils intégrés.", "button": "Découvrir Windows", "url": "https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release", "repo": "https://github.com/XodeonLabsBE/XOS", "icon": "⊞", "tone": "blue", "note": "Windows 10 et 11" },
+        { "name": "Android", "tag": "MOBILE ET TABLETTE", "description": "Un espace tactile avec lanceur, dock, fenêtres déplaçables et prise en charge souris et clavier.", "button": "Découvrir Android", "url": "https://github.com/XodeonLabsBE/XOS-Android/releases/tag/XOS-Release", "repo": "https://github.com/XodeonLabsBE/XOS-Android", "icon": "◉", "tone": "green", "note": "Android 13 ou ultérieur" },
+        { "name": "iPhone et iPad", "tag": "IOS NATIF", "description": "Retrouve l’expérience XOS sur iPhone et iPad : lanceur, dock, panneaux d’apps et personnalisation.", "button": "Découvrir iOS", "url": "https://github.com/XodeonLabsBE/XOS-IOS/releases/tag/XOS-Release", "repo": "https://github.com/XodeonLabsBE/XOS-IOS", "icon": "⌘", "tone": "violet", "note": "iOS 17 ou ultérieur" }
+      ]
+    },
+    {
+      "id": "features",
+      "type": "features",
+      "title": "Un bureau qui te ressemble",
+      "subtitle": "Les détails utiles sont à portée de main. À toi de choisir comment organiser ton espace.",
+      "items": [
+        { "icon": "◫", "title": "Tout personnaliser", "description": "Ajuste l’apparence de ton espace selon tes goûts." },
+        { "icon": "▱", "title": "Travailler à ta façon", "description": "Un dock, des fenêtres et un lanceur pour garder l’essentiel sous la main." },
+        { "icon": "⌘", "title": "Retrouver tes outils", "description": "Accède rapidement à tes fichiers, tes notes et tes applications." }
+      ]
+    },
+    {
+      "id": "join",
+      "type": "callout",
+      "eyebrow": "LE PROJET CONTINUE",
+      "title": "XOS évolue avec sa communauté.",
+      "body": "Découvre le code, consulte les guides ou partage tes idées avec le projet.",
+      "button": "Visiter GitHub",
+      "url": "https://github.com/XodeonLabsBE/XOS"
+    }
+  ]
+}

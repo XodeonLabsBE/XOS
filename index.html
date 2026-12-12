@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="XOS réunit un espace de travail portable sur Windows, Android et iOS.">
+  <title>XOS — un espace, trois plateformes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="editor.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <div class="announcement" id="announcement"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="XOS, accueil"><span class="brand-mark">x</span><span>XOS</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale"></nav>
+    <div class="top-actions">
+      <a class="nav-download" href="https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release">Télécharger <span>↗</span></a>
+      <button class="login-button" id="loginButton" type="button">Connexion éditeur</button>
+      <button class="icon-button mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <div class="workspace" id="workspace">
+    <aside class="editor-rail palette" id="palette" aria-label="Éléments à ajouter" hidden>
+      <div class="rail-heading"><div><span class="overline">CONSTRUCTEUR</span><h2>Ajouter</h2></div><span class="live-dot"></span></div>
+      <p class="rail-hint">Glisse un bloc sur la page ou clique pour l’ajouter.</p>
+      <div class="palette-list">
+        <button class="palette-item" draggable="true" data-new="hero"><span class="palette-icon">✳</span><span><b>Bannière</b><small>Titre, texte et liens</small></span><i>⠿</i></button>
+        <button class="palette-item" draggable="true" data-new="platforms"><span class="palette-icon">▦</span><span><b>Plateformes</b><small>Cartes de téléchargement</small></span><i>⠿</i></button>
+        <button class="palette-item" draggable="true" data-new="features"><span class="palette-icon">✧</span><span><b>Fonctionnalités</b><small>Points forts de XOS</small></span><i>⠿</i></button>
+        <button class="palette-item" draggable="true" data-new="callout"><span class="palette-icon">↗</span><span><b>Appel à l’action</b><small>Bandeau avec bouton</small></span><i>⠿</i></button>
+        <button class="palette-item" draggable="true" data-new="text"><span class="palette-icon">T</span><span><b>Texte libre</b><small>Une section personnalisée</small></span><i>⠿</i></button>
+      </div>
+      <div class="rail-foot"><span class="save-indicator" id="saveIndicator"><i></i> Modifications locales</span><button class="publish-button" id="publishButton" type="button">Publier sur le site <span>↑</span></button><button class="exit-edit" id="exitEdit" type="button">Quitter l’éditeur</button></div>
+    </aside>
+
+    <main class="page" id="page">
+      <div id="dropHint" class="drop-hint" hidden>Déposer le bloc ici <span>＋</span></div>
+      <div id="siteContent" aria-live="polite"></div>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </main>
+
+    <aside class="editor-rail inspector" id="inspector" aria-label="Propriétés du bloc" hidden>
+      <div class="rail-heading"><div><span class="overline">PERSONNALISATION</span><h2>Propriétés</h2></div><button class="icon-button inspector-close" id="clearSelection" aria-label="Désélectionner">×</button></div>
+      <div id="inspectorContent" class="inspector-content"><div class="empty-inspector"><span>✦</span><b>Sélectionne un bloc</b><p>Clique sur une section pour modifier son contenu et ses liens.</p></div></div>
+      <div class="inspector-foot"><span>Les changements sont enregistrés après publication.</span></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="auth-dialog" id="authDialog">
+    <form method="dialog" class="dialog-x"><button aria-label="Fermer">×</button></form>
+    <div class="dialog-icon">⌘</div>
+    <span class="overline">ACCÈS SÉCURISÉ</span>
+    <h2>Connexion à GitHub</h2>
+    <p>Un jeton à accès limité permet à l’éditeur de publier le contenu sur la branche <code>Website</code>. Il reste en mémoire et disparaît quand tu fermes ou actualises la page.</p>
+    <label for="githubToken">Jeton personnel finement limité</label>
+    <input id="githubToken" type="password" autocomplete="off" placeholder="github_pat_…">
+    <div class="token-help"><b>Accès requis</b><span>Dépôt <code>XodeonLabsBE/XOS</code> · contenu en lecture et écriture</span><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">Créer un jeton sur GitHub ↗</a></div>
+    <button class="dialog-submit" id="connectButton" type="button">Vérifier et se connecter <span>→</span></button>
+    <div class="dialog-status" id="dialogStatus" role="status"></div>
+    <p class="security-note">N’entre jamais ton mot de passe GitHub ici. Le jeton n’est envoyé qu’à l’API officielle de GitHub.</p>
+  </dialog>
+</body>
+</html>

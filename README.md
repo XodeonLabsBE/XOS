@@ -1,48 +1,31 @@
-# XOS — one workspace, three platforms
+# XOS Website
 
-XOS is a family of free personal workspace apps. The Windows edition is a portable desktop environment for removable drives. Android and iOS bring an XOS-inspired touch workspace to phones and tablets. Each platform has its own source repository, installation guide, and releases.
+Site web statique XOS avec éditeur visuel par glisser-déposer. Les fichiers de ce site sont séparés du code source des applications Windows, Android et iOS.
 
-## Choose your platform
+## Aperçu
 
-### Windows
+- `index.html` — structure et fenêtre de connexion
+- `styles.css` et `editor.css` — présentation responsive et styles de l’éditeur
+- `app.js` — rendu, édition, glisser-déposer et publication via l’API GitHub
+- `content.json` — contenu et ordre des sections du site
 
-[![Download for Windows](README-buttons/windows.png)](https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release)
+Le site fonctionne comme page GitHub Pages depuis la branche `Website`. Pour l’activer, ouvre **Settings → Pages**, choisis **Deploy from a branch**, sélectionne `Website` et le dossier `/ (root)`, puis enregistre. L’adresse proposée par GitHub apparaîtra sur cette page.
 
-The portable Windows desktop includes a customizable top bar and dock, Start menu, internal app windows, profiles, file workflows, personalization, and backup/update tools. Extract the current portable package to a writable folder or USB drive and start `Start.bat`.
+## Utiliser l’éditeur
 
-- [Windows source and guide](https://github.com/XodeonLabsBE/XOS)
-- [Windows Wiki](https://github.com/XodeonLabsBE/XOS/wiki)
-- [Windows current release](https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release)
+1. Ouvre le site publié sur une adresse HTTPS.
+2. Clique **Connexion éditeur**.
+3. Crée un jeton GitHub finement limité pour le dépôt `XodeonLabsBE/XOS`, avec la permission **Contents: Read and write**. GitHub ajoute automatiquement la lecture des métadonnées.
+4. Colle le jeton dans le formulaire et connecte-toi.
+5. Fais glisser un type de bloc depuis **Ajouter** vers la page, ou clique dessus. Attrape la poignée `⠿` pour réordonner les sections.
+6. Sélectionne une section pour modifier son contenu et ses liens dans **Propriétés**. Utilise `×` pour supprimer un bloc ; ajoute ou enlève des éléments dans les sections de plateformes et de fonctionnalités.
+7. Clique **Publier sur le site** pour enregistrer le nouveau `content.json` sur `Website`.
 
-### Android
+Le jeton n’est jamais enregistré dans les fichiers du site ni dans le stockage du navigateur. Il reste seulement en mémoire jusqu’à l’actualisation ou la fermeture de l’onglet. Ne saisis jamais ton mot de passe GitHub. Crée un jeton à durée limitée et révoque-le dans les paramètres GitHub quand tu n’en as plus besoin.
 
-[![Download for Android](README-buttons/android.png)](https://github.com/XodeonLabsBE/XOS-Android/releases/tag/XOS-Release)
+## Versions XOS
 
-The native Android workspace supports touch, mouse, and keyboard input, with a launcher, dock, movable app windows, Files, Notes, and personalization. It requires Android 13 or later.
-
-- [Android source and guide](https://github.com/XodeonLabsBE/XOS-Android)
-- [Android Wiki](https://github.com/XodeonLabsBE/XOS-Android/wiki)
-- [Android current release](https://github.com/XodeonLabsBE/XOS-Android/releases/tag/XOS-Release)
-
-### iPhone and iPad
-
-[![Install for Apple Device](README-buttons/ios.png)](https://github.com/XodeonLabsBE/XOS-IOS/releases/tag/XOS-Release)
-
-The native iOS workspace includes a searchable launcher, dock, movable app panels, Notes, selected file imports, and personalization. It requires iOS 17 or later. The IPA is unsigned; use Sideloadly on Windows or Mac to sign and install it. A paid Apple Developer membership is not required for personal sideloading, though free Apple account signatures expire periodically.
-
-- [iOS source and guide](https://github.com/XodeonLabsBE/XOS-IOS)
-- [iOS Wiki](https://github.com/XodeonLabsBE/XOS-IOS/wiki)
-- [iOS current IPA](https://github.com/XodeonLabsBE/XOS-IOS/releases/tag/XOS-Release)
-
-## Shared ideas
-
-Across all three platforms, XOS focuses on an organized workspace with a top bar or status area, app launcher, dock, personal appearance settings, and simple access to files and notes. Mobile editions are regular apps running within Android or iOS; they do not replace the phone's system launcher or run Windows `.exe` programs.
-
-## Project documentation
-
-- [Combined XOS Wiki](https://github.com/XodeonLabsBE/XOS/wiki)
-- [Windows user guide](https://github.com/XodeonLabsBE/XOS/wiki/Using-XOS)
-- [Android user guide](https://github.com/XodeonLabsBE/XOS-Android/blob/main/USER_GUIDE.md)
-- [iOS user guide](https://github.com/XodeonLabsBE/XOS-IOS/blob/main/USER_GUIDE.md)
-
-This repository is the XOS project landing page. Platform source code and release assets remain in their corresponding repositories.
+- [Windows — code, guide et version actuelle](https://github.com/XodeonLabsBE/XOS)
+- [Android — code, guide et version actuelle](https://github.com/XodeonLabsBE/XOS-Android)
+- [iPhone et iPad — code, guide et version actuelle](https://github.com/XodeonLabsBE/XOS-IOS)
+- [Wiki XOS](https://github.com/XodeonLabsBE/XOS/wiki)
