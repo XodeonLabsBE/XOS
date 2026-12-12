@@ -6,7 +6,7 @@ XOS is a family of free personal workspace apps. The Windows edition is a portab
 
 ### Windows
 
-[![Download for Windows](windows-button.png)](https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release)
+[![Download for Windows](README-buttons/windows.png)](https://github.com/XodeonLabsBE/XOS/releases/tag/XOS-Release)
 
 The portable Windows desktop includes a customizable top bar and dock, Start menu, internal app windows, profiles, file workflows, personalization, and backup/update tools. Extract the current portable package to a writable folder or USB drive and start `Start.bat`.
 
@@ -16,7 +16,7 @@ The portable Windows desktop includes a customizable top bar and dock, Start men
 
 ### Android
 
-[![Download for Android](fall-guys-android.png)](https://github.com/XodeonLabsBE/XOS-Android/releases/tag/XOS-Release)
+[![Download for Android](README-buttons/android.png)](https://github.com/XodeonLabsBE/XOS-Android/releases/tag/XOS-Release)
 
 The native Android workspace supports touch, mouse, and keyboard input, with a launcher, dock, movable app windows, Files, Notes, and personalization. It requires Android 13 or later.
 
@@ -26,7 +26,7 @@ The native Android workspace supports touch, mouse, and keyboard input, with a l
 
 ### iPhone and iPad
 
-[![Install for Apple Device](install-button-apple.png)](https://github.com/XodeonLabsBE/XOS-IOS/releases/tag/XOS-Release)
+[![Install for Apple Device](README-buttons/ios.png)](https://github.com/XodeonLabsBE/XOS-IOS/releases/tag/XOS-Release)
 
 The native iOS workspace includes a searchable launcher, dock, movable app panels, Notes, selected file imports, and personalization. It requires iOS 17 or later. The IPA is unsigned; use Sideloadly on Windows or Mac to sign and install it. A paid Apple Developer membership is not required for personal sideloading, though free Apple account signatures expire periodically.
 
